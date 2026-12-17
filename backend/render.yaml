@@ -2,6 +2,7 @@ services:
   - type: web
     name: al-farook-api
     runtime: node
+    rootDir: backend
     buildCommand: npm install
     startCommand: npm start
     port: 10000
